@@ -52,3 +52,9 @@ python scripts/pick.py "photos" --output "photo-pick-output"
 使用支持 Skill 的本地 Agent 时，可加载 [Quick Photo Pick Skill](skills/quick-photo-pick/SKILL.md)，由 Agent 调用同一个本地命令。
 
 项目由 **扫雷教你做AI** 制作，代码采用 [MIT 许可证](LICENSE)。人脸、眼部关键点和眼部锐度分析复用 Facet 的组件。模型和实验原图由各自上游提供。 [Facet](https://github.com/ncoevoet/facet)
+
+---
+
+选好照片后，可以在浏览器里给逆光人像补光，比较打光前后的效果。
+
+[打光台（中文）](https://relightdesk.cn/) · [RelightDesk (English)](https://relightdesk.net/)
